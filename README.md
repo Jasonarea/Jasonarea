@@ -1,186 +1,89 @@
-# Hyeonsun Jung (Jason) 👋
+# Hyeonsun Jung
 
-### Software Engineer | Exploring Human-Centered Computing, AI, and Music Technology
+### Music producer and software engineer · Seoul
 
-Interested in building technologies that support
-**human creativity, interaction, and meaningful real-world experiences.**
+I produce and mix music, and I write software. Lately I build the analysis tools
+I wish existed for my own mixes.
 
-[![Email](https://img.shields.io/badge/Email-hyeonsuns123@gmail.com-red?style=flat&logo=gmail)](mailto:hyeonsuns123@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-JasonJung-blue?style=flat&logo=linkedin)](https://linkedin.com/in/hyeonsun-jung)
-
----
-
-## About Me
-
-I am a software engineer with 6+ years of professional experience
-building large-scale financial systems at Samsung SDS and the
-Korean Federation of Community Credit Cooperoperatives (KFCC).
-
-My engineering experience spans financial platforms, biometric
-authentication, transaction infrastructure, and software quality,
-with a focus on building reliable systems under real-world constraints.
-
-Beyond engineering, I have a long-standing background in music.
-I have played piano since childhood and currently explore music
-production using Logic Pro and MIDI-based workflows.
-
-These experiences have led me to become increasingly interested in
-how computing interacts with people — from human-centered systems
-and Human–AI Interaction to emerging applications in Music Technology.
-
-I am currently preparing for graduate study in Computer Science
-and Music Technology, with the long-term goal of exploring
-human-centered and creative applications of computing through
-research and engineering.
+[![Portfolio](https://img.shields.io/badge/Portfolio-jasonarea.github.io-2f5d8a?style=flat)](https://jasonarea.github.io)
+[![Email](https://img.shields.io/badge/Email-hyeonsuns123@gmail.com-d9683f?style=flat&logo=gmail&logoColor=white)](mailto:hyeonsuns123@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-hyeonsun--jung-0a66c2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/hyeonsun-jung)
 
 ---
 
-## Research Interests
+## Music
 
-My current interests lie broadly at the intersection of
-**computing, human interaction, and creativity**.
+**Maybe an Ordinary Love Story** (어쩌면 뻔한 사랑 이야기) — single, released 2 October 2026
+as **J.Finn**. Arrangement, production, keyboards, mixing and mastering by me;
+words, music and vocals by Hwang Won Bin.
 
-- Human–Computer Interaction
-- Human–AI Interaction
-- Human-Centered AI
-- Music Technology
-- Human–AI Musical Creativity
-- Creative Computing
-- Interactive Music Systems
+[Spotify](https://open.spotify.com/track/3Fi5NCLl4s65Q0dRyzVNAG) ·
+[Apple Music](https://music.apple.com/kr/album/%EC%96%B4%EC%A9%8C%EB%A9%B4-%EB%BB%94%ED%95%9C-%EC%82%AC%EB%9E%91-%EC%9D%B4%EC%95%BC%EA%B8%B0-single/6817870448?l=en-GB) ·
+[Melon](https://www.melon.com/song/detail.htm?songId=603284866) ·
+[YouTube](https://youtu.be/iHdzEhJUyfg)
 
-I am particularly interested in how computational systems can
-augment human capabilities while preserving human agency,
-judgment, and creativity.
+I have also mixed a live worship multitrack set every month since February 2023,
+and study MIDI production and arrangement weekly with producer ShieK.
 
 ---
 
-## Current Research Project
+## Current project
 
-### 🎧 Spectral Analysis for Music Production
+### [Reference-Based Mix Feedback](https://github.com/Jasonarea/reference-based-mix-feedback)
 
-I am currently developing a small research-oriented project
-investigating how computational audio analysis can support
-decision-making in music production.
+> How much of a mixing decision can be derived from measurable differences against
+> a reference recording, rather than from memory of how a mix is supposed to sound?
 
-The project uses Python and `librosa` to analyze spectral
-characteristics of multitrack audio and investigate potential
-frequency masking.
+Commercial reference tracks are a poor match for live worship recordings, and
+comparing by ear across that gap is exactly the skill a beginner does not have yet.
+The tool loudness-normalizes a mix and a professionally produced recording of the
+same song, compares their long-term average spectra, and reports the difference as
+frequency-band EQ suggestions.
 
-**Initial Research Question**
+`Python` · `librosa` · `NumPy` · `SciPy` · `pyloudnorm` · EBU R128 loudness normalization
 
-> Can computational spectral analysis help music producers identify
-> potential frequency masking in multitrack mixes?
-
-**Technologies**
-
-`Python` · `librosa` · `NumPy` · `Matplotlib`
-
-**Status:** Early-stage research & prototyping
+**Status:** steps 1, 3 and 4 implemented. Validation against an engineer's actual
+revisions is next, and is what keeps this from being a plausible-sounding heuristic.
 
 ---
 
-## Engineering Experience
+## Engineering
 
-### Samsung SDS
-**Software Engineer**
+**Samsung SDS** — Software Engineer, AX Division, financial clients · *May 2024 – present*
+Full-stack OTP/MFA authentication with cryptographic workflows and bulk issuance;
+backend, frontend and batch components for Monimo, Samsung Financial Networks'
+unified mobile service. Holds the company's Best Reviewer designation (2026).
 
-Full-stack development for large-scale financial platforms,
-with experience in software architecture, testing,
-code review, and production system development.
+**Korean Federation of Community Credit Cooperatives** — Software Engineer,
+External Systems · *Nov 2019 – Mar 2024* (internship Nov 2019 – Feb 2020)
+Led palm-vein biometric authentication for branch teller identity verification,
+integrated with banking workflows and airport security networks. Maintained C-based
+FEP systems for firm banking, auto-debit and interbank transfer on Oracle.
 
-### Korean Federation of Community Credit Cooperatives (KFCC)
-**Software Engineer**
-
-Worked on financial infrastructure and authentication systems,
-including biometric authentication and high-volume
-transaction processing systems.
-
----
-
-## Technical Skills
-
-**Languages**
-
-`Java` · `C` · `Python` · `JavaScript` · `SQL`
-
-**Areas**
-
-`Software Engineering` · `Distributed/Financial Systems` ·
-`Authentication Systems` · `Human–Computer Interaction` ·
-`Audio Analysis`
-
-**Creative Technology**
-
-`Logic Pro` · `MIDI` · `librosa`
+| Repository | Organization | Focus |
+|---|---|---|
+| [Palm-Vein Biometric Authentication](https://github.com/Jasonarea/palm-vein-biometric-auth) | KFCC | Biometric authentication, teller workflows |
+| [Bulk Interbank Transfer System](https://github.com/Jasonarea/bulk-interbank-transfer) | KFCC | Asynchronous processing, recipient verification |
+| [Monimo Financial Platform](https://github.com/Jasonarea/monimo-financial-platform) | Samsung SDS | Full-stack development, UX-driven design |
 
 ---
 
-## Music & Creative Work
+## Interests
 
-Music has been a long-standing part of my life alongside engineering.
-
-- Piano
-- Music production with Logic Pro
-- MIDI-based production
-- Band performance and leadership
-- Independent music projects
-- Preparing my debut single
-
-I am increasingly interested in exploring how my background
-in software engineering can contribute to new forms of
-musical creation and interaction.
+- Measurable criteria for mixing and production decisions, particularly outside
+  controlled studio conditions
+- Audio analysis tools for people who produce music without formal engineering training
+- Human–AI interaction in creative software, where a suggestion has to be
+  understandable enough to accept or reject
 
 ---
 
-## Current Direction
+## Background
 
-My work is increasingly centered around one broad question:
+**B.S. in Software Engineering** — Gachon University, *Mar 2012 – Aug 2019*
+GPA 3.84 / 4.5 · major 3.94 / 4.5
 
-> **How can computing augment human capabilities, interaction, and creativity?**
-
-I am currently exploring this question across both
-human-centered computing and music technology.
----
-
-## Selected Projects
-
-| Project | Organization | Key Focus |
-|--------|-------------|-----------|
-| [Palm-Vein Biometric Authentication](https://github.com/Jasonarea/palm-vein-biometric-auth) | KFCC | Usable Security, Biometric UX |
-| [Bulk Interbank Transfer System](https://github.com/Jasonarea/bulk-interbank-transfer) | KFCC | Security + Usability, Async UX |
-| [Electronic Banking Transfer Refactoring](https://github.com/Jasonarea/electronic_banking_transfer-refactoring) | KFCC | Service Decoupling, Legacy Modernization |
-| [Monimo Financial Platform](https://github.com/Jasonarea/monimo-financial-platform) | Samsung SDS | Full-Stack Development, UX-Driven Design |
-| [Mobile OTP / MFA System](#) | Samsung SDS | Authentication, Cryptographic Workflows |
-
----
-
-## Education
-
-**B.E. in Software Engineering** — Gachon University *(Mar 2012 – Aug 2019)*  
-GPA: 3.84/4.5 (Major: 3.94/4.5)  
-Completed core coursework in data structures, algorithms, operating systems, databases, and computer networks.
-
----
-
-## Skills
-
-**Languages:** Java, C, Python, JavaScript, SQL  
-**Security:** Mobile OTP, MFA, Biometric Authentication, Cryptographic Workflows  
-**Infrastructure:** FEP, Interbank Networks, Core Banking Modules  
-**Engineering:** Spring, Vue.js, Oracle SQL, MSA, TDD, Mockito  
-**AI/ML:** LLM, LangChain, Reverse Engineering Agents  
-
----
-
-## Creative Work
-
-I have spent the past three years composing and producing music using Logic Pro.  
-I am preparing to release my debut album, which has deepened my interest in the intersection of **music technology and security** — particularly how intelligent creative interfaces can be designed with both usability and privacy in mind.
-
----
-
-## Languages
-
-🇰🇷 Korean (Native) · 🇺🇸 English (Professional) · 🇯🇵 Japanese (Basic)
-
----
+**Audio** Logic Pro · arrangement · MIDI programming · mixing · mastering · live multitrack recording · keyboards
+**Code** Java · Python · C · JavaScript · SQL · Spring · Vue.js · Oracle · librosa
+**Certificates** Claude Certified Associate – Foundations (2026) · AWS Solutions Architect – Associate (2024) · Samsung AI Certified Test, Advanced (2025)
+**Languages** Korean (native) · English (TOEFL iBT 100) · Japanese (basic)
